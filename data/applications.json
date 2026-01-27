@@ -1,0 +1,256 @@
+{
+  "categories": [
+    {
+      "name": "Outils Texte & Dys",
+      "icon": "accessories-text-editor",
+      "apps": [
+        {"name": "Dia", "exec": "dia", "description": "Éditeur de diagrammes"},
+        {"name": "GanttProject", "exec": "ganttproject", "description": "Gestion de projets"},
+        {"name": "XMind", "exec": "xmind", "description": "Cartes mentales"},
+        {"name": "ADELE-TEAM", "exec": "adele-team", "description": "Aide à la lecture"},
+        {"name": "Anki", "exec": "anki", "description": "Cartes mémoire"},
+        {"name": "Balabolka", "exec": "balabolka", "description": "Synthèse vocale"},
+        {"name": "ChewingWord", "exec": "chewingword", "description": "Aide à la lecture"},
+        {"name": "DicomLexiqueFr", "exec": "dicomlexiquefr", "description": "Dictionnaire médical"},
+        {"name": "Dicorime", "exec": "dicorime", "description": "Dictionnaire de rimes"},
+        {"name": "dspeech", "exec": "dspeech", "description": "Synthèse vocale"},
+        {"name": "FriLogos", "exec": "frilogos", "description": "Logiciel orthophonie"},
+        {"name": "Loupe", "exec": "loupe", "description": "Loupe d'écran"},
+        {"name": "NaturalReader16", "exec": "naturalreader16", "description": "Lecteur vocal"},
+        {"name": "Naturalsoft", "exec": "naturalsoft", "description": "Outils dys"},
+        {"name": "OSK", "exec": "osk", "description": "Clavier virtuel"},
+        {"name": "Sibylle vK", "exec": "sibylle", "description": "Aide à l'écriture"},
+        {"name": "ToutEnClic", "exec": "toutenclic", "description": "Suite éducative"},
+        {"name": "Voix", "exec": "voix", "description": "Synthèse vocale"}
+      ]
+    },
+    {
+      "name": "Dessin & Animation",
+      "icon": "applications-graphics",
+      "apps": [
+        {"name": "Artweaver", "exec": "artweaver", "description": "Peinture numérique"},
+        {"name": "Pencil2D", "exec": "pencil2d", "description": "Animation 2D"},
+        {"name": "Audacity", "exec": "audacity", "description": "Éditeur audio"},
+        {"name": "CDex", "exec": "cdex", "description": "Extraction audio CD"},
+        {"name": "IDRT", "exec": "idrt", "description": "Outils audio"}
+      ]
+    },
+    {
+      "name": "Bureautique",
+      "icon": "applications-office",
+      "apps": [
+        {"name": "Bibliothèque", "exec": "bibliotheque", "description": "Gestion bibliothèque"},
+        {"name": "LibreOffice", "exec": "libreoffice", "description": "Suite bureautique"}
+      ]
+    },
+    {
+      "name": "EPS & Sport",
+      "icon": "applications-games",
+      "apps": [
+        {"name": "AcroEPS V3 Découverte", "exec": "acroeps_decouverte", "description": "EPS niveau découverte"},
+        {"name": "AcroEPS V3 Expert", "exec": "acroeps_expert", "description": "EPS niveau expert"},
+        {"name": "AcroEPS V3 Intermédiaire", "exec": "acroeps_intermediaire", "description": "EPS niveau intermédiaire"},
+        {"name": "CF_d1_426_Demo", "exec": "cf_demo", "description": "Course d'orientation"},
+        {"name": "Kinovea", "exec": "kinovea", "description": "Analyse vidéo sport"},
+        {"name": "OCAD 7 sCOOL", "exec": "ocad7", "description": "Cartographie CO"},
+        {"name": "OCAD Viewer 2020", "exec": "ocad_viewer", "description": "Visionneuse OCAD"},
+        {"name": "Virtual Metronome", "exec": "pc_9_virtual_metronome", "description": "Métronome virtuel"},
+        {"name": "Purple Pen", "exec": "purplepen", "description": "Course d'orientation"},
+        {"name": "QuickRoute", "exec": "quickroute", "description": "Analyse GPS"}
+      ]
+    },
+    {
+      "name": "Français & Littérature",
+      "icon": "accessories-dictionary",
+      "apps": [
+        {"name": "Bréviaire Orthographe", "exec": "breviaire-orthographe", "description": "Référence orthographique"},
+        {"name": "Le Littré 2.0", "exec": "lelittre", "description": "Dictionnaire français"},
+        {"name": "Le Conjugueur Grammaire", "exec": "leconjugueur", "description": "Conjugaison & grammaire"},
+        {"name": "Twine", "exec": "twine", "description": "Création d'histoires interactives"}
+      ]
+    },
+    {
+      "name": "Arts Graphiques",
+      "icon": "applications-multimedia",
+      "apps": [
+        {"name": "Anim V1.00", "exec": "animv100", "description": "Animation"},
+        {"name": "BDnF", "exec": "bdnf", "description": "Création BD"},
+        {"name": "BD Studio Pratic", "exec": "bdstudiopratic", "description": "Studio BD"},
+        {"name": "Blender", "exec": "blender", "description": "Modélisation 3D"},
+        {"name": "GIMP", "exec": "gimp", "description": "Éditeur d'images"},
+        {"name": "Inkscape", "exec": "inkscape", "description": "Dessin vectoriel"},
+        {"name": "Krita", "exec": "krita", "description": "Peinture numérique"},
+        {"name": "PhotoFiltre 7", "exec": "photofiltre", "description": "Retouche photo"},
+        {"name": "Xia", "exec": "xia", "description": "Images interactives"},
+        {"name": "XnView", "exec": "xnview", "description": "Visionneuse images"}
+      ]
+    },
+    {
+      "name": "Internet & Communication",
+      "icon": "applications-internet",
+      "apps": [
+        {"name": "Firefox", "exec": "firefox", "description": "Navigateur web"},
+        {"name": "Google Chrome", "exec": "google-chrome", "description": "Navigateur web"},
+        {"name": "Skype", "exec": "skype", "description": "Vidéoconférence"},
+        {"name": "Thunderbird", "exec": "thunderbird", "description": "Client email"}
+      ]
+    },
+    {
+      "name": "Langues",
+      "icon": "preferences-desktop-locale",
+      "apps": [
+        {"name": "Allemand", "exec": "langues_allemand", "description": "Apprentissage allemand"},
+        {"name": "Anglais", "exec": "langues_anglais", "description": "Apprentissage anglais"},
+        {"name": "Catalan", "exec": "langues_catalan", "description": "Apprentissage catalan"},
+        {"name": "Commun", "exec": "langues_commun", "description": "Outils langues"},
+        {"name": "Espagnol", "exec": "langues_espagnol", "description": "Apprentissage espagnol"},
+        {"name": "Italien", "exec": "langues_italien", "description": "Apprentissage italien"},
+        {"name": "Occitan", "exec": "langues_occitan", "description": "Apprentissage occitan"},
+        {"name": "Portugais", "exec": "langues_portugais", "description": "Apprentissage portugais"},
+        {"name": "Russe", "exec": "langues_russe", "description": "Apprentissage russe"}
+      ]
+    },
+    {
+      "name": "Mathématiques",
+      "icon": "accessories-calculator",
+      "apps": [
+        {"name": "Calculatrice", "exec": "calculatrice_b", "description": "Calculatrice"},
+        {"name": "EduPython", "exec": "edupython", "description": "Python éducatif"},
+        {"name": "GeoGebra 6", "exec": "geogebra", "description": "Géométrie dynamique"},
+        {"name": "Labo Fonctions", "exec": "labo_fonct", "description": "Laboratoire fonctions"},
+        {"name": "MathGraph32", "exec": "mathgraph32", "description": "Grapheur mathématique"},
+        {"name": "Maxima", "exec": "maxima", "description": "Calcul formel"},
+        {"name": "NumWorks", "exec": "numworks", "description": "Émulateur calculatrice"},
+        {"name": "Scratch 3", "exec": "scratch", "description": "Programmation visuelle"},
+        {"name": "Sine Qua Non", "exec": "sinequanon", "description": "Traceur de courbes"},
+        {"name": "Xcas", "exec": "xcas", "description": "Calcul formel"}
+      ]
+    },
+    {
+      "name": "Technologie & CAO",
+      "icon": "applications-engineering",
+      "apps": [
+        {"name": "ArchiFacile", "exec": "archifacile", "description": "Plan d'architecture"},
+        {"name": "FreeCAD", "exec": "freecad", "description": "CAO 3D"},
+        {"name": "K-3D", "exec": "k3d", "description": "Modélisation 3D"},
+        {"name": "MakeHuman", "exec": "makehuman", "description": "Modélisation personnages"},
+        {"name": "Sweet Home 3D", "exec": "sweethome3d", "description": "Aménagement intérieur"}
+      ]
+    },
+    {
+      "name": "Musique",
+      "icon": "applications-multimedia",
+      "apps": [
+        {"name": "MuseScore", "exec": "musescore", "description": "Édition partitions"}
+      ]
+    },
+    {
+      "name": "Philosophie",
+      "icon": "help-browser",
+      "apps": [
+        {"name": "Classiques Philosophie", "exec": "classiques_philo", "description": "Textes philosophiques"},
+        {"name": "Sujets Dissertation", "exec": "sujets_dissertation", "description": "Base de sujets"},
+        {"name": "Textes Philo", "exec": "textes_philo", "description": "Corpus philosophique"}
+      ]
+    },
+    {
+      "name": "Géographie",
+      "icon": "applications-science",
+      "apps": [
+        {"name": "Logiquiz", "exec": "logiquiz", "description": "Quiz géographie"},
+        {"name": "Google Earth Pro", "exec": "google-earth-pro", "description": "Globe terrestre 3D"},
+        {"name": "LEOWorks", "exec": "leoworks", "description": "Images satellites"},
+        {"name": "QGIS", "exec": "qgis", "description": "SIG"}
+      ]
+    },
+    {
+      "name": "Informatique",
+      "icon": "applications-development",
+      "apps": [
+        {"name": "BlueGriffon", "exec": "bluegriffon", "description": "Éditeur HTML"},
+        {"name": "SQLite", "exec": "sqlite", "description": "Base de données"},
+        {"name": "Wireshark", "exec": "wireshark", "description": "Analyse réseau"}
+      ]
+    },
+    {
+      "name": "Sciences Physiques",
+      "icon": "applications-science",
+      "apps": [
+        {"name": "Atelier Physique-Chimie", "exec": "atelier_phy_ch", "description": "Expériences virtuelles"},
+        {"name": "Chimie", "exec": "chimie", "description": "Outils chimie"},
+        {"name": "GUM", "exec": "gum", "description": "Incertitudes mesures"},
+        {"name": "Initio2", "exec": "initio2", "description": "Physique-Chimie"},
+        {"name": "Physique", "exec": "physique", "description": "Outils physique"},
+        {"name": "Specamp", "exec": "specamp", "description": "Spectroscopie"},
+        {"name": "VESTA", "exec": "vesta", "description": "Visualisation cristallographie"}
+      ]
+    },
+    {
+      "name": "SVT",
+      "icon": "applications-science",
+      "apps": [
+        {"name": "Anatomie", "exec": "anatomie", "description": "Atlas anatomique"},
+        {"name": "Atelier SVT", "exec": "atelier_svt", "description": "Outils SVT"},
+        {"name": "Biologie", "exec": "biologie", "description": "Outils biologie"},
+        {"name": "Climats", "exec": "climats", "description": "Étude climats"},
+        {"name": "Evolution", "exec": "evolution", "description": "Évolution espèces"},
+        {"name": "Géologie", "exec": "geologie", "description": "Sciences Terre"},
+        {"name": "Gestion Écosystèmes", "exec": "gestion-ecosystemes", "description": "Écologie"},
+        {"name": "Mesurim2", "exec": "mesurim2", "description": "Traitement images"},
+        {"name": "ViasSVT", "exec": "viasvt", "description": "Ressources SVT"}
+      ]
+    },
+    {
+      "name": "Utilitaires",
+      "icon": "applications-accessories",
+      "apps": [
+        {"name": "7-Zip", "exec": "7z", "description": "Compression fichiers"},
+        {"name": "ConvertAll", "exec": "convertall", "description": "Convertisseur unités"},
+        {"name": "DeepBurner", "exec": "deepburner", "description": "Gravure CD/DVD"},
+        {"name": "DOSBox", "exec": "dosbox", "description": "Émulateur DOS"},
+        {"name": "Freeplane", "exec": "freeplane", "description": "Cartes mentales"},
+        {"name": "HotPot", "exec": "hotpot", "description": "Exercices interactifs"},
+        {"name": "HTTrack", "exec": "httrack", "description": "Copie sites web"},
+        {"name": "InfraRecorder", "exec": "infrarecorder", "description": "Gravure"},
+        {"name": "Notepad++", "exec": "notepad++", "description": "Éditeur texte avancé"},
+        {"name": "Numedocs", "exec": "numedocs", "description": "Gestion documents"},
+        {"name": "OpenBoard", "exec": "openboard", "description": "Tableau blanc"},
+        {"name": "PCChrono", "exec": "pcchrono", "description": "Chronométrage"},
+        {"name": "PDF-XChange Viewer", "exec": "pdfxchange", "description": "Lecteur PDF"},
+        {"name": "PDFsam", "exec": "pdfsam", "description": "Manipulation PDF"},
+        {"name": "Placide", "exec": "placide", "description": "Gestion documents"},
+        {"name": "Pointofix", "exec": "pointofix", "description": "Annotation écran"},
+        {"name": "QR Code", "exec": "qrcode", "description": "Génération QR codes"},
+        {"name": "RapidSVN", "exec": "rapidsvn", "description": "Client SVN"},
+        {"name": "SmartSVN", "exec": "smartsvn", "description": "Client SVN"},
+        {"name": "Sozi", "exec": "sozi", "description": "Présentations SVG"},
+        {"name": "VUE", "exec": "vue", "description": "Cartes conceptuelles"}
+      ]
+    },
+    {
+      "name": "Vidéo & Multimédia",
+      "icon": "applications-multimedia",
+      "apps": [
+        {"name": "ActivePresenter", "exec": "activepresenter", "description": "Capture vidéo"},
+        {"name": "Avidemux", "exec": "avidemux", "description": "Montage vidéo"},
+        {"name": "DVD Styler", "exec": "dvdstyler", "description": "Création DVD"},
+        {"name": "Format Factory", "exec": "formatfactory", "description": "Conversion formats"},
+        {"name": "Free Video Editor", "exec": "freevideoeditor", "description": "Montage vidéo"},
+        {"name": "Freez Screen Video", "exec": "freezscreen", "description": "Capture écran"},
+        {"name": "GSpot", "exec": "gspot", "description": "Info codecs vidéo"},
+        {"name": "HandBrake", "exec": "handbrake", "description": "Transcodage vidéo"},
+        {"name": "Video Converter", "exec": "videoconverter", "description": "Conversion vidéo"},
+        {"name": "MediaCoder", "exec": "mediacoder", "description": "Transcodage"},
+        {"name": "MPC-HC", "exec": "mpc-hc", "description": "Lecteur multimédia"},
+        {"name": "MonkeyJam", "exec": "monkeyjam", "description": "Stop motion"},
+        {"name": "NCH Software", "exec": "nchsoft", "description": "Suite multimédia"},
+        {"name": "OpenShot", "exec": "openshot", "description": "Montage vidéo"},
+        {"name": "PocketDivX Encoder", "exec": "pocketdivx", "description": "Encodage DivX"},
+        {"name": "VirtualDubMOD", "exec": "virtualdubmod", "description": "Traitement vidéo"},
+        {"name": "VLC", "exec": "vlc", "description": "Lecteur multimédia"},
+        {"name": "VLMC", "exec": "vlmc", "description": "Montage vidéo"},
+        {"name": "YouTube Downloader HD", "exec": "youtube-dl", "description": "Téléchargement vidéos"}
+      ]
+    }
+  ]
+}

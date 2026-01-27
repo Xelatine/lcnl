@@ -1,0 +1,72 @@
+{
+  "_comment": "Fichier exemple pour ajouter vos propres applications",
+  "_instructions": [
+    "1. Copiez ce fichier et renommez-le en 'my_apps.json'",
+    "2. Ajoutez vos catégories et applications",
+    "3. Modifiez applications.json pour inclure vos nouvelles entrées",
+    "4. Ou créez un script pour fusionner les fichiers JSON"
+  ],
+  
+  "categories": [
+    {
+      "name": "Mes Applications",
+      "icon": "applications-other",
+      "apps": [
+        {
+          "name": "Exemple App 1",
+          "exec": "mon-application",
+          "description": "Description de mon application personnalisée"
+        },
+        {
+          "name": "Exemple App 2",
+          "exec": "/chemin/vers/mon/app",
+          "description": "Application avec chemin complet"
+        },
+        {
+          "name": "Script Personnalisé",
+          "exec": "bash /home/user/scripts/mon_script.sh",
+          "description": "Lancer un script bash"
+        }
+      ]
+    },
+    {
+      "name": "Outils Système",
+      "icon": "applications-system",
+      "apps": [
+        {
+          "name": "Terminal",
+          "exec": "gnome-terminal",
+          "description": "Ouvrir un terminal"
+        },
+        {
+          "name": "Gestionnaire de fichiers",
+          "exec": "nautilus",
+          "description": "Explorateur de fichiers"
+        },
+        {
+          "name": "Moniteur système",
+          "exec": "gnome-system-monitor",
+          "description": "Surveiller les ressources système"
+        }
+      ]
+    }
+  ],
+  
+  "_available_icons": [
+    "applications-education",
+    "applications-science",
+    "applications-graphics",
+    "applications-multimedia",
+    "applications-internet",
+    "applications-games",
+    "applications-office",
+    "applications-development",
+    "applications-engineering",
+    "applications-system",
+    "applications-accessories",
+    "accessories-text-editor",
+    "accessories-calculator",
+    "accessories-dictionary",
+    "preferences-desktop-locale"
+  ]
+}
