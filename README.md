@@ -44,7 +44,7 @@ L'application propose :
 16. **SVT** - Anatomie, biologie, géologie, écologie
 17. **Vidéo & Multimédia** - Montage vidéo, conversion, capture d'écran
 
-## 🔧 Prérequis
+##  Prérequis
 
 ### Dépendances système
 
@@ -64,7 +64,7 @@ Sur **Arch Linux** :
 sudo pacman -S gtk3 json-glib base-devel cmake
 ```
 
-## 🚀 Installation
+##  Installation
 
 ### Méthode 1 : Compilation avec Make (recommandée)
 
@@ -133,7 +133,7 @@ Ou depuis le menu applications de votre bureau (Éducation > LCNL).
 - `Ctrl+F` : Activer la recherche
 - `Ctrl+Q` : Quitter l'application
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Ajouter vos propres applications
 
@@ -169,7 +169,7 @@ Vous pouvez utiliser n'importe quelle icône du thème système. Quelques exempl
 
 Liste complète : `/usr/share/icons/`
 
-## 🔍 Résolution de problèmes
+##  Résolution de problèmes
 
 ### L'application ne se lance pas
 
@@ -197,7 +197,7 @@ g++ --version
 
 Version minimale requise : GCC 7.0 ou supérieur.
 
-## 🛠️ Développement
+##  Développement
 
 ### Structure du projet
 
