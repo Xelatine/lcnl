@@ -6,7 +6,7 @@
 
 **LCNL (Le Cartable Numérique Linux)** est une application de bureau moderne pour Linux qui organise et lance automatiquement vos applications éducatives. Elle propose une interface intuitive avec classement par catégories et recherche intégrée.
 
-## 📸 Captures d'écran
+##  Captures d'écran
 
 L'application propose :
 - **Interface moderne** avec barre latérale de catégories
