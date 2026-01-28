@@ -257,4 +257,3 @@ Pour toute question ou suggestion :
 
 ---
 
-**LCNL** - Simplifier l'accès aux outils numériques éducatifs sous Linux
