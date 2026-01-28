@@ -1,0 +1,68 @@
+# Doxyfile pour LCNL
+
+PROJECT_NAME           = "LCNL"
+PROJECT_NUMBER         = "1.1.0"
+PROJECT_BRIEF          = "Le Cartable Numérique Linux - Educational Application Launcher"
+OUTPUT_DIRECTORY       = docs
+CREATE_SUBDIRS         = YES
+
+INPUT                  = src include README.md
+RECURSIVE              = YES
+EXCLUDE_PATTERNS       = */build/* */tests/*
+FILE_PATTERNS          = *.cpp *.h *.md
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+HTML_COLORSTYLE_HUE    = 210
+HTML_COLORSTYLE_SAT    = 100
+HTML_COLORSTYLE_GAMMA  = 80
+
+GENERATE_LATEX         = NO
+GENERATE_MAN           = YES
+GENERATE_RTF           = NO
+GENERATE_XML           = YES
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = NO
+
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+DOT_PATH               = /usr/bin/dot
+
+CLASS_DIAGRAMS         = YES
+COLLABORATION_GRAPH    = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = NO
+
+ALPHABETICAL_INDEX     = YES
+COLS_IN_ALPHA_INDEX    = 5
+
+GENERATE_TREEVIEW      = YES
+DISABLE_INDEX          = NO
+FULL_SIDEBAR           = NO
+
+USE_MDFILE_AS_MAINPAGE = README.md
+
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+
+EXAMPLE_PATH           = data
+EXAMPLE_PATTERNS       = *.json
+EXAMPLE_RECURSIVE      = NO

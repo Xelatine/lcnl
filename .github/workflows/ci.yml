@@ -1,0 +1,267 @@
+name: CI/CD LCNL
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+  release:
+    types: [ created ]
+
+env:
+  BUILD_TYPE: Release
+
+jobs:
+  # ========================================
+  # Tests sur Ubuntu
+  # ========================================
+  test-ubuntu:
+    name: Test sur Ubuntu 22.04
+    runs-on: ubuntu-22.04
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation des dépendances
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y \
+          libgtk-3-dev \
+          libjson-glib-dev \
+          build-essential \
+          cmake \
+          libgtest-dev \
+          imagemagick
+    
+    - name: Vérification du système
+      run: ./check_system.sh
+    
+    - name: Configuration CMake
+      run: cmake -B build -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}}
+    
+    - name: Compilation
+      run: cmake --build build --config ${{env.BUILD_TYPE}}
+    
+    - name: Exécution des tests
+      working-directory: build
+      run: ctest --output-on-failure
+    
+    - name: Génération des icônes
+      run: |
+        chmod +x scripts/generate-icons.sh
+        ./scripts/generate-icons.sh
+    
+    - name: Upload des artifacts
+      uses: actions/upload-artifact@v3
+      with:
+        name: lcnl-ubuntu-build
+        path: build/lcnl
+
+  # ========================================
+  # Tests sur Fedora
+  # ========================================
+  test-fedora:
+    name: Test sur Fedora
+    runs-on: ubuntu-latest
+    container:
+      image: fedora:latest
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation des dépendances
+      run: |
+        dnf install -y \
+          gtk3-devel \
+          json-glib-devel \
+          gcc-c++ \
+          make \
+          cmake \
+          gtest-devel \
+          ImageMagick
+    
+    - name: Compilation
+      run: |
+        cmake -B build
+        cmake --build build
+    
+    - name: Exécution des tests
+      working-directory: build
+      run: ctest --output-on-failure
+
+  # ========================================
+  # Analyse de code statique
+  # ========================================
+  static-analysis:
+    name: Analyse statique
+    runs-on: ubuntu-22.04
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation de cppcheck
+      run: sudo apt-get install -y cppcheck
+    
+    - name: Analyse cppcheck
+      run: |
+        cppcheck --enable=all --inconclusive \
+          --suppress=missingIncludeSystem \
+          --error-exitcode=1 \
+          src/ include/
+    
+    - name: Vérification du format
+      run: |
+        sudo apt-get install -y clang-format
+        find src include -name '*.cpp' -o -name '*.h' | \
+          xargs clang-format --dry-run --Werror
+
+  # ========================================
+  # Couverture de code
+  # ========================================
+  coverage:
+    name: Couverture de code
+    runs-on: ubuntu-22.04
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation des dépendances
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y \
+          libgtk-3-dev \
+          libjson-glib-dev \
+          build-essential \
+          cmake \
+          libgtest-dev \
+          gcov \
+          lcov
+    
+    - name: Compilation avec couverture
+      run: |
+        cmake -B build -DCMAKE_BUILD_TYPE=Debug -DCODE_COVERAGE=ON
+        cmake --build build
+    
+    - name: Exécution des tests
+      working-directory: build
+      run: ctest --output-on-failure
+    
+    - name: Génération du rapport
+      run: |
+        lcov --capture --directory build --output-file coverage.info
+        lcov --remove coverage.info '/usr/*' --output-file coverage.info
+        lcov --list coverage.info
+    
+    - name: Upload vers Codecov
+      uses: codecov/codecov-action@v3
+      with:
+        file: ./coverage.info
+        fail_ci_if_error: false
+
+  # ========================================
+  # Build des packages
+  # ========================================
+  build-packages:
+    name: Construction des packages
+    runs-on: ubuntu-22.04
+    needs: [test-ubuntu, test-fedora]
+    if: github.event_name == 'release'
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation des dépendances
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y \
+          libgtk-3-dev \
+          libjson-glib-dev \
+          build-essential \
+          cmake \
+          dpkg-dev \
+          rpm \
+          imagemagick
+    
+    - name: Génération des icônes
+      run: |
+        chmod +x scripts/generate-icons.sh
+        ./scripts/generate-icons.sh
+    
+    - name: Build du package Debian
+      run: |
+        mkdir -p packaging/debian/lcnl/DEBIAN
+        mkdir -p packaging/debian/lcnl/usr/bin
+        mkdir -p packaging/debian/lcnl/usr/share/applications
+        mkdir -p packaging/debian/lcnl/usr/share/lcnl
+        mkdir -p packaging/debian/lcnl/usr/share/icons/hicolor/48x48/apps
+        
+        cmake -B build -DCMAKE_BUILD_TYPE=Release
+        cmake --build build
+        
+        cp build/lcnl packaging/debian/lcnl/usr/bin/
+        cp resources/lcnl.desktop packaging/debian/lcnl/usr/share/applications/
+        cp data/applications.json packaging/debian/lcnl/usr/share/lcnl/
+        cp resources/icons/lcnl-48x48.png packaging/debian/lcnl/usr/share/icons/hicolor/48x48/apps/lcnl.png
+        
+        cat > packaging/debian/lcnl/DEBIAN/control << EOF
+        Package: lcnl
+        Version: 1.0.0
+        Section: education
+        Priority: optional
+        Architecture: amd64
+        Depends: libgtk-3-0, libjson-glib-1.0-0
+        Maintainer: LCNL Team <contact@lcnl.org>
+        Description: Le Cartable Numérique Linux
+         Application de bureau pour organiser et lancer
+         des applications éducatives sous Linux.
+        EOF
+        
+        dpkg-deb --build packaging/debian/lcnl
+        mv packaging/debian/lcnl.deb lcnl-1.0.0-amd64.deb
+    
+    - name: Upload du package Debian
+      uses: actions/upload-artifact@v3
+      with:
+        name: lcnl-debian-package
+        path: lcnl-1.0.0-amd64.deb
+    
+    - name: Attacher à la release
+      uses: actions/upload-release-asset@v1
+      if: github.event_name == 'release'
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      with:
+        upload_url: ${{ github.event.release.upload_url }}
+        asset_path: ./lcnl-1.0.0-amd64.deb
+        asset_name: lcnl-1.0.0-amd64.deb
+        asset_content_type: application/vnd.debian.binary-package
+
+  # ========================================
+  # Documentation
+  # ========================================
+  build-docs:
+    name: Génération de la documentation
+    runs-on: ubuntu-22.04
+    
+    steps:
+    - name: Checkout du code
+      uses: actions/checkout@v3
+    
+    - name: Installation de Doxygen
+      run: sudo apt-get install -y doxygen graphviz
+    
+    - name: Génération de la documentation
+      run: |
+        doxygen Doxyfile || echo "Doxyfile non trouvé, passage ignoré"
+    
+    - name: Publication sur GitHub Pages
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./docs/html

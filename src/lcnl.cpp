@@ -210,8 +210,11 @@ void LCNL::create_category_page(const Category& category) {
     
     // Titre de la catégorie
     GtkWidget *title_label = gtk_label_new(NULL);
-    std::string markup = "<span size='x-large' weight='bold'>" + category.name + "</span>";
-    gtk_label_set_markup(GTK_LABEL(title_label), markup.c_str());
+    gchar *escaped = g_markup_escape_text("Vidéo & Multimédia", -1);
+    // escaped contient maintenant : "Vidéo &amp; Multimédia"
+    std::string markup = std::string("<span>") + escaped + "</span
+    g_free(escaped);
+    gtk_label_set_markup(label, markup.c_str());
     gtk_widget_set_halign(title_label, GTK_ALIGN_START);
     gtk_grid_attach(GTK_GRID(grid), title_label, 0, 0, 4, 1);
     

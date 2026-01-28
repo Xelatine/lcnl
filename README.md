@@ -6,7 +6,7 @@
 
 **LCNL (Le Cartable Numérique Linux)** est une application de bureau moderne pour Linux qui organise et lance automatiquement vos applications éducatives. Elle propose une interface intuitive avec classement par catégories et recherche intégrée.
 
-## 📸 Captures d'écran
+##  Captures d'écran
 
 L'application propose :
 - **Interface moderne** avec barre latérale de catégories
@@ -14,17 +14,17 @@ L'application propose :
 - **Recherche instantanée** pour trouver rapidement vos outils
 - **Lancement en un clic** de toutes vos applications
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
-- 🗂️ **17 catégories d'applications** couvrant tous les domaines éducatifs
-- 🔍 **Recherche en temps réel** dans toutes les applications
-- 🚀 **Lancement rapide** avec gestion d'erreurs
-- 🎨 **Interface GTK3** moderne et responsive
-- 📚 **Plus de 200 applications** préconfigurées
-- ⚙️ **Configuration JSON** facilement modifiable
-- 🌍 **100% compatible Linux**
+-  **17 catégories d'applications** couvrant tous les domaines éducatifs
+-  **Recherche en temps réel** dans toutes les applications
+-  **Lancement rapide** avec gestion d'erreurs
+-  **Interface GTK3** moderne et responsive
+-  **Plus de 200 applications** préconfigurées
+-  **Configuration JSON** facilement modifiable
+-  **100% compatible Linux**
 
-## 📦 Catégories disponibles
+## Catégories disponibles
 
 1. **Outils Texte & Dys** - Aide à la lecture, synthèse vocale, outils pour dyslexiques
 2. **Dessin & Animation** - Logiciels de dessin, animation 2D, édition audio
@@ -44,7 +44,7 @@ L'application propose :
 16. **SVT** - Anatomie, biologie, géologie, écologie
 17. **Vidéo & Multimédia** - Montage vidéo, conversion, capture d'écran
 
-## 🔧 Prérequis
+##  Prérequis
 
 ### Dépendances système
 
@@ -64,7 +64,7 @@ Sur **Arch Linux** :
 sudo pacman -S gtk3 json-glib base-devel cmake
 ```
 
-## 🚀 Installation
+##  Installation
 
 ### Méthode 1 : Compilation avec Make (recommandée)
 
@@ -110,7 +110,7 @@ g++ -std=c++17 -o lcnl src/lcnl.cpp \
 ./lcnl
 ```
 
-## 📖 Utilisation
+##  Utilisation
 
 ### Lancement de l'application
 
@@ -133,7 +133,7 @@ Ou depuis le menu applications de votre bureau (Éducation > LCNL).
 - `Ctrl+F` : Activer la recherche
 - `Ctrl+Q` : Quitter l'application
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Ajouter vos propres applications
 
@@ -169,7 +169,7 @@ Vous pouvez utiliser n'importe quelle icône du thème système. Quelques exempl
 
 Liste complète : `/usr/share/icons/`
 
-## 🔍 Résolution de problèmes
+##  Résolution de problèmes
 
 ### L'application ne se lance pas
 
@@ -197,7 +197,7 @@ g++ --version
 
 Version minimale requise : GCC 7.0 ou supérieur.
 
-## 🛠️ Développement
+##  Développement
 
 ### Structure du projet
 
@@ -209,7 +209,7 @@ LCNL/
 │   └── lcnl.h            # Fichiers d'en-tête
 ├── data/
 │   └── applications.json # Configuration des applications
-├── build/                # Fichiers compilés (généré)
+├── build/                # Fichiers compilés
 ├── CMakeLists.txt        # Configuration CMake
 ├── Makefile              # Makefile alternatif
 └── README.md             # Cette documentation
@@ -225,7 +225,7 @@ Les contributions sont les bienvenues ! Pour contribuer :
 4. Poussez vers la branche
 5. Ouvrez une Pull Request
 
-## 📝 TODO / Améliorations futures
+##  TODO / Améliorations futures
 
 - [ ] Ajout de favoris
 - [ ] Historique des applications lancées
@@ -236,21 +236,21 @@ Les contributions sont les bienvenues ! Pour contribuer :
 - [ ] Mode kiosque pour les écoles
 - [ ] Intégration avec gestionnaire de paquets
 
-## 📄 Licence
+##  Licence
 
 Ce projet est sous licence GPL-3.0. Voir le fichier `LICENSE` pour plus de détails.
 
-## 👥 Auteurs
+##  Auteurs
 
 Développé pour l'éducation nationale française.
 
-## 🙏 Remerciements
+##  Remerciements
 
 - Communauté GTK+ pour l'excellent framework
 - Tous les développeurs d'applications éducatives libres
 - Les enseignants qui utilisent ces outils au quotidien
 
-## 📧 Contact & Support
+##  Contact & Support
 
 Pour toute question ou suggestion :
 - Ouvrir une issue sur GitHub
@@ -258,4 +258,4 @@ Pour toute question ou suggestion :
 
 ---
 
-**LCNL** - Simplifier l'accès aux outils numériques éducatifs sous Linux 🐧📚
+**LCNL** - Simplifier l'accès aux outils numériques éducatifs sous Linux
