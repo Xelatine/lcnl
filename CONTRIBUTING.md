@@ -2,7 +2,7 @@
 
 Merci de votre intérêt pour contribuer à LCNL ! Ce document explique comment participer au projet.
 
-## 🤝 Comment contribuer
+##  Comment contribuer
 
 ### Rapporter des bugs
 
@@ -79,7 +79,7 @@ Pour ajouter des applications éducatives à la liste par défaut :
 
 7. **Créez une Pull Request** sur GitHub
 
-## 📝 Standards de code
+##  Standards de code
 
 ### Style C++
 
@@ -134,7 +134,7 @@ Types de commits :
 - `Test:` Ajout de tests
 - `Chore:` Maintenance
 
-## 🧪 Tests
+##  Tests
 
 Avant de soumettre une PR :
 
@@ -155,7 +155,7 @@ Avant de soumettre une PR :
    - Les applications se lancent (celles installées)
    - Aucun crash ou comportement étrange
 
-## 📋 Checklist PR
+##  Checklist PR
 
 Avant de soumettre votre Pull Request, vérifiez :
 
@@ -167,7 +167,7 @@ Avant de soumettre votre Pull Request, vérifiez :
 - [ ] Les nouveaux fichiers sont ajoutés au .gitignore si nécessaire
 - [ ] La description de la PR est claire et détaillée
 
-## 🎯 Priorités actuelles
+##  Priorités actuelles
 
 Domaines où nous avons particulièrement besoin d'aide :
 
@@ -178,7 +178,7 @@ Domaines où nous avons particulièrement besoin d'aide :
 5. **Performances** : Optimisation du chargement
 6. **Accessibilité** : Améliorer l'accessibilité
 
-## 💡 Idées de contributions
+##  Idées de contributions
 
 ### Faciles
 - Ajouter des applications à la liste
@@ -198,7 +198,7 @@ Domaines où nous avons particulièrement besoin d'aide :
 - Ajouter des statistiques d'utilisation
 - Intégration avec les gestionnaires de paquets
 
-## 🔐 Sécurité
+##  Sécurité
 
 Si vous découvrez une vulnérabilité de sécurité :
 
@@ -207,11 +207,11 @@ Si vous découvrez une vulnérabilité de sécurité :
 3. Décrivez la vulnérabilité en détail
 4. Attendez la correction avant de divulguer
 
-## 📜 Licence
+##  Licence
 
 En contribuant à LCNL, vous acceptez que vos contributions soient sous licence GPL-3.0.
 
-## ❓ Questions
+##  Questions
 
 Des questions sur la contribution ?
 
@@ -219,7 +219,7 @@ Des questions sur la contribution ?
 - Contactez les mainteneurs
 - Consultez la documentation existante
 
-## 🙏 Remerciements
+##  Remerciements
 
 Merci à tous les contributeurs qui aident à améliorer LCNL !
 
