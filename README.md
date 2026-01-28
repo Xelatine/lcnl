@@ -24,7 +24,6 @@ L'application propose :
 -  **Configuration JSON** facilement modifiable
 -  **100% compatible Linux**
 
-## Catégories disponibles
 
 1. **Outils Texte & Dys** - Aide à la lecture, synthèse vocale, outils pour dyslexiques
 2. **Dessin & Animation** - Logiciels de dessin, animation 2D, édition audio

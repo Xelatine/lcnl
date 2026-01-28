@@ -207,7 +207,7 @@ Si vous découvrez une vulnérabilité de sécurité :
 3. Décrivez la vulnérabilité en détail
 4. Attendez la correction avant de divulguer
 
-## 📜 Licence
+##  Licence
 
 En contribuant à LCNL, vous acceptez que vos contributions soient sous licence GPL-3.0.
 
